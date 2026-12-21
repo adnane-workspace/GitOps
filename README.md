@@ -1,1 +1,2 @@
 # GitOps
+kubectl get nodes
